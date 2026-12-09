@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.streamlit/secrets.toml
+data/analysis_history.json
+/models/phishguard_model.pth
+smart_home_lighting.pl
+students.pl
